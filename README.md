@@ -5,12 +5,12 @@ Gồm **Gọi tên bằng ảnh** và **Thẻ giấy** (quét đáp án cả l�
 > Ý tưởng: trang giấy ô li của sổ gọi tên. Ảnh học sinh như ảnh thẻ ghim trên giấy, đầu **bút đỏ** nhảy qua từng em, chậm dần, rồi **khoanh tròn** em được gọi.
 
 ## Đưa lên mạng bằng GitHub Pages (miễn phí, cập nhật online)
-**Chỉ đưa lên các file ứng dụng: `index.html`, `version.json`, `README.md`, `CHANGELOG.md`. KHÔNG đưa file dữ liệu `.json` có ảnh học sinh.** Dữ liệu lớp, ảnh, câu hỏi luôn nằm trong trình duyệt của từng máy.
+**Chỉ đưa lên các file ứng dụng: `index.html`, `version.json`, `config.json`, `README.md`, `CHANGELOG.md`. KHÔNG đưa file dữ liệu `.json` có ảnh học sinh.** Dữ liệu lớp, ảnh, câu hỏi luôn nằm trong trình duyệt của từng máy.
 
 Lần đầu (khoảng 5 phút):
 1. Đăng nhập https://github.com (tài khoản `tmthiengct`).
 2. Góc trên phải **+ → New repository**. *Repository name*: `but-do`. Chọn **Public**. Không tick gì thêm. Bấm **Create repository**.
-3. Ở trang repo trống, bấm link **uploading an existing file**. Kéo thả 4 file `index.html`, `version.json`, `README.md`, `CHANGELOG.md` vào. Bấm **Commit changes**.
+3. Ở trang repo trống, bấm link **uploading an existing file**. Kéo thả các file `index.html`, `version.json`, `config.json`, `README.md`, `CHANGELOG.md` vào. Bấm **Commit changes**.
 4. Vào **Settings → Pages**. Mục *Build and deployment*: Source = **Deploy from a branch**, Branch = **main**, thư mục **/(root)** → **Save**.
 5. Đợi 1–2 phút, tải lại trang Settings → Pages sẽ hiện địa chỉ: **https://tmthiengct.github.io/but-do/**
 6. Mở địa chỉ đó trên máy tính và điện thoại. Lần đầu mỗi máy: **Sao lưu & chuyển máy → Nhập từ file .json** để đưa lớp và ảnh vào. Trên điện thoại: menu trình duyệt → **Thêm vào Màn hình chính** để có biểu tượng như ứng dụng.
@@ -22,6 +22,17 @@ Mỗi lần nâng cấp (không phải xóa gì):
 3. Dữ liệu lớp, ảnh, câu hỏi, thống kê **giữ nguyên** vì địa chỉ trang không đổi.
 
 Lưu ý: dữ liệu không tự đồng bộ giữa máy tính và điện thoại; dùng Sao lưu → Nhập .json để chuyển. Nên sao lưu định kỳ.
+
+## Dùng điện thoại làm camera (v1.6)
+Ở **Ống kính may mắn** chọn *Nguồn camera: Camera điện thoại* → *Sẵn sàng quét ngay*; ở **Thẻ giấy** bấm *Dùng điện thoại*. Máy tính hiện mã QR → điện thoại quét mã bằng camera → mở trang, bấm *Cho phép* camera → hình truyền thẳng sang máy tính (WebRTC qua PeerJS, không lưu lại). Điện thoại và máy tính nên dùng chung Wi-Fi. Trên điện thoại có nút *Đổi camera* (trước/sau) và *Kết thúc*.
+
+## Bắt buộc đăng nhập Gmail (tùy chọn)
+Mặc định không cần đăng nhập. Muốn bắt buộc thầy cô đăng nhập Gmail trên bản online:
+1. Vào https://console.cloud.google.com → tạo dự án (ví dụ *But Do*).
+2. **APIs & Services → OAuth consent screen**: chọn *External*, điền tên ứng dụng “Bút Đỏ”, email hỗ trợ, lưu. Ở mục *Test users* thêm Gmail các thầy cô được dùng (khi ứng dụng để chế độ *Testing* thì chỉ những Gmail này đăng nhập được – đây là danh sách cho phép đơn giản nhất). Muốn mọi Gmail đều vào được thì bấm *Publish app*.
+3. **APIs & Services → Credentials → Create credentials → OAuth client ID** → *Web application* → *Authorized JavaScript origins* thêm `https://tmthiengct.github.io` → *Create* → sao chép **Client ID** (dạng `…apps.googleusercontent.com`).
+4. Trên GitHub, mở file `config.json` trong repo `but-do` → bấm bút chì sửa → dán Client ID vào `"googleClientId"`. Có thể giới hạn thêm: `"allowEmails": ["a@gmail.com"]` hoặc `"allowDomains": ["gocongtay.edu.vn"]` → *Commit changes*.
+Sau 1–2 phút, mở trang sẽ hiện màn **Đăng nhập Bút Đỏ**. Mỗi Gmail có dữ liệu riêng trên thiết bị; góc dưới menu hiện tên, Gmail và nút *Đăng xuất*. Lưu ý: đây là lớp bảo vệ ở trình duyệt (ứng dụng không có máy chủ), đủ để quản lý ai dùng, không phải bảo mật tuyệt đối.
 
 ## Cách dùng nhanh
 1. Mở bản online (xem mục GitHub Pages) hoặc mở `index.html` bằng Chrome/Edge (không cần cài đặt).

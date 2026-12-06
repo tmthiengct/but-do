@@ -1,5 +1,12 @@
 # Nhật ký thay đổi
 
+## v1.6.0 – 06/12/2026
+- Thông báo giữa màn hình trước mỗi lần tải ảnh: ảnh chỉ lưu trên máy, không đưa lên internet; điều khoản miễn trừ trách nhiệm, bắt buộc tick đồng ý.
+- Dùng điện thoại làm camera qua mã QR (Ống kính may mắn, Thẻ giấy).
+- Tùy chọn bắt buộc đăng nhập Gmail (config.json), dữ liệu tách riêng theo từng Gmail.
+- Hiển thị trên sân khấu: Ảnh + tên / Chỉ ảnh / Chỉ tên.
+- Ảnh và tên tự giãn cách, không còn em bị che khuất; luôn nằm trong khung.
+
 ## v1.5.0 – 06/12/2026
 - Tên trên vòng quay tự co cỡ chữ theo độ rộng từng ô, không tràn sang ô bên cạnh hay ra ngoài vành.
 - Hiện số phiên bản; bản online (GitHub Pages) tự báo “Có bản mới · Cập nhật ngay” qua `version.json`.
