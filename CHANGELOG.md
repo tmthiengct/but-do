@@ -1,0 +1,42 @@
+# Nhật ký thay đổi
+
+## v1.5.0 – 06/12/2026
+- Tên trên vòng quay tự co cỡ chữ theo độ rộng từng ô, không tràn sang ô bên cạnh hay ra ngoài vành.
+- Hiện số phiên bản; bản online (GitHub Pages) tự báo “Có bản mới · Cập nhật ngay” qua `version.json`.
+- Hướng dẫn đưa lên GitHub Pages trong README.
+
+## v1.4.1 – 06/12/2026
+- Vòng quay trình chiếu phủ kín màn hình.
+- Tên rút gọn (chữ lót + tên), trùng thì thêm họ trong ngoặc: (Bùi) Bảo Trân / (Nguyễn) Bảo Trân; màn kết quả hiện họ tên đầy đủ, ẩn mã học sinh.
+- Bỏ phông Patrick Hand (thiếu dấu tiếng Việt) – chữ không còn đè dấu.
+- Dấu đúng/sai mới (vòng tròn xanh ✓ / đỏ ✕ có lấp lánh), biểu tượng trên ô đáp án không đè chữ.
+- Trả lời sai tự chọn “Chưa đúng” kể cả ở Ống kính (gắn tên sau vẫn tính).
+
+## v1.4 – 06/12/2026
+- Đổi tên giáo viên thành Thầy Trần Minh Thiện.
+- Thêm Vòng quay may mắn và Ống kính may mắn.
+- Màn câu hỏi mới: bấm đáp án, tô xanh nhấp nháy đáp án đúng, âm thanh đúng/sai, không còn dòng đáp án bên dưới; ảnh và tên học sinh không bị che khi gọi nhiều em.
+- Ô chọn lớp: bỏ chữ “Lớp” bị lặp, thêm mục “＋ Tạo lớp mới…”.
+
+## v1.3 – 05/12/2026
+- Menu bên trái chia nhóm, ô chọn lớp, thanh trên có đường dẫn và tìm học sinh; thu gọn menu; menu trượt trên điện thoại.
+- Ngân hàng câu hỏi mới: 4 dạng câu, mức độ, giải thích; sửa/nhân bản/xóa/đổi thứ tự.
+- Tạo câu hỏi bằng AI qua khóa Google AI Studio (Gemini), đính kèm Word/PDF/ảnh, chọn số câu từng dạng.
+- Nhập câu hỏi từ Word theo mẫu up LMS và mẫu đề AI Studio; dán chữ.
+- Xuất Word mẫu up LMS và mẫu đề.
+- Gọi tên và Thẻ giấy dùng được câu hỏi dạng mới.
+
+## v1.2 – 05/12/2026
+- Nhập danh sách từ file vnEdu (.xls/.xlsx, nhiều lớp một lần) có mã học sinh; ghép ảnh theo mã cho mọi lớp bằng cách chọn thư mục.
+- Sân khấu mới: 5 phông nền động, ảnh tròn viền màu, 8 kiểu bay (thêm Vô cực, Bong bóng), quỹ đạo mờ, chế độ trình chiếu toàn màn hình.
+- Nhạc nền khi quét (4 bản tự tạo + tải MP3), âm lượng; màn gọi được tên có kèn, chũm chọe, vỗ tay, tia sáng, pháo giấy toàn màn hình, mã HS.
+- Nhập .json gộp với dữ liệu hiện có thay vì ghi đè.
+
+## v1.1 – 04/12/2026
+- Thêm **Thẻ giấy**: in bộ thẻ 64 mã riêng, quét bằng camera hoặc ảnh chụp, chấm A/B/C/D, biểu đồ kết quả, nhập tay, lịch sử và bảng điểm dán Excel.
+- Bộ câu hỏi hỗ trợ trắc nghiệm 4 lựa chọn (dấu | hoặc dán cột Excel); Gọi tên hiển thị lựa chọn và đáp án.
+- Thống kê thêm cột Thẻ giấy đúng/sai.
+
+## v1.0 – 04/12/2026
+- Bản đầu tiên: quản lý lớp & ảnh, ghép ảnh hàng loạt, 6 kiểu xếp ảnh, bút đỏ quét và khoanh tròn,
+  nhiều em/lượt, không gọi trùng, điểm danh, bộ câu hỏi, chấm đúng/sai, thống kê, sao lưu/khôi phục.
