@@ -79,7 +79,7 @@ Kiểm thử: mẫu LMS đọc đủ 60/60 câu, mẫu AI Studio 5/5 câu.
 3. Hoặc **Sao lưu → Nhập từ file .json**: nhập file dữ liệu đã có sẵn ảnh (gộp với dữ liệu hiện có, lớp trùng tên được thay).
 
 ## Trình chiếu, nhạc nền và hiệu ứng (v1.2)
-- **Kiểu bay**: Trộn đều, Vòng tròn, Vô cực ∞, Bong bóng, Xoáy ốc, Làn sóng, Bay tự do, Đổi chỗ (có vẽ quỹ đạo mờ).
+- **Kiểu bay**: Trộn đều, Vòng tròn, Vô cực ∞, Bong bóng, Trái tim ♥, Làn sóng, Bay tự do, Đổi chỗ (có vẽ quỹ đạo mờ).
 - **Phông nền**: Bình minh, Đại dương, Kẹo ngọt, Đêm sao, Giấy ô li. **Khung ảnh**: tròn viền màu hoặc ảnh thẻ.
 - **Nhạc nền khi quét** (tự tạo bằng Web Audio, không cần file): Nhạc vui nhộn, Trống dồn hồi hộp, Đồng hồ tích tắc, Không gian huyền ảo; hoặc **tải nhạc MP3 của thầy** (lưu lại trên máy). Nút ▶ nghe thử, thanh âm lượng.
 - **Khi gọi được tên**: nhạc tắt dần, trống dồn, kèn chiến thắng, chũm chọe, **tiếng vỗ tay**, pháo giấy toàn màn hình, ảnh lớn có vòng bút đỏ, tên to, mã học sinh, chấm Đúng/Chưa đúng, câu hỏi bên cạnh.
@@ -106,7 +106,7 @@ Bộ nhận diện thẻ tự viết (khối `<script id="paper-detector">`, đ�
 |---|---|
 | Lớp | Nhiều lớp, dán danh sách từ Excel, giữ nguyên ảnh/thống kê khi sửa danh sách |
 | Ảnh | Ghép ảnh hàng loạt theo tên hoặc STT, tự cắt vuông + nén ~25 KB/ảnh, em chưa có ảnh hiện chữ cái đầu |
-| Gọi tên | 6 kiểu xếp: Trộn đều, Vòng tròn lớp, Xoáy ốc, Đổi chỗ, Làn sóng, Tung giấy |
+| Gọi tên | 6 kiểu xếp: Trộn đều, Vòng tròn lớp, Trái tim, Đổi chỗ, Làn sóng, Tung giấy |
 | Luật | Thời gian quét, 1–6 em/lượt, không gọi trùng (tự sang vòng mới khi hết lớp), điểm danh vắng |
 | Câu hỏi | Bộ câu hỏi dạng `Câu hỏi | Đáp án`, rút ngẫu nhiên khi gọi, nút hiện đáp án |
 | Thống kê | Lượt gọi, đúng/sai, tỉ lệ đúng, em chưa được gọi; sắp xếp cột; sao chép sang Excel |

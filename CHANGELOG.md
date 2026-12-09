@@ -1,5 +1,12 @@
 # Nhật ký thay đổi
 
+## v1.6.1 – 09/12/2026
+- Kiểu bay mượt, chậm rãi trở lại như trước: bỏ cách “đẩy cứng” khi tránh che khuất, thay bằng giãn cách mềm (ảnh trôi ra từ từ, không giật).
+- Thay kiểu Xoáy ốc bằng **Trái tim ♥** (1–2 vòng tim, phân bố đều theo đường viền).
+- Màn hình kết quả nhiều em: nút “✔ Đúng / ✘ Chưa đúng” không còn tràn khung; ô đáp án hiển thị gọn, không bị xuống dòng từng chữ.
+- “Gọi lại từ đầu”: có hỏi xác nhận, xóa hẳn danh sách đã gọi, đưa số lượt về 0, dựng lại sân khấu (giữ thống kê đúng/sai).
+- Menu thu gọn: logo, chip lớp, ảnh đại diện không còn tràn; nút « / » đổi chiều theo trạng thái.
+
 ## v1.6.0 – 06/12/2026
 - Thông báo giữa màn hình trước mỗi lần tải ảnh: ảnh chỉ lưu trên máy, không đưa lên internet; điều khoản miễn trừ trách nhiệm, bắt buộc tick đồng ý.
 - Dùng điện thoại làm camera qua mã QR (Ống kính may mắn, Thẻ giấy).
