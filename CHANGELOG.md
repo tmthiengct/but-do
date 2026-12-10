@@ -1,5 +1,16 @@
 # Nhật ký thay đổi
 
+## v1.7.0 – 10/12/2026
+- **Mỗi câu hỏi – một em**: “Số em mỗi lượt” đưa về 1 (5 em cùng lúc là do ô này để 5, không phải do bộ có 5 câu). Bấm **Câu tiếp ▶ / Space** là sang câu mới và gọi 1 em mới.
+- Khung **Câu hỏi** dùng chung cho Gọi tên bằng ảnh, Vòng quay, Ống kính: chọn bộ, tiến độ “Đã hỏi x/y · ✔ · ✘”, nút ↺ Về câu 1; thứ tự Lần lượt/Ngẫu nhiên (không lặp câu trong một lượt bộ).
+- **Hiện câu hỏi trước khi gọi tên**: cả lớp cùng suy nghĩ, rồi mới thả ảnh bay/quay/quét chọn em trả lời.
+- **Đếm giờ suy nghĩ** (tùy chọn): đồng hồ đếm ngược, 5 giây cuối tích tắc, hết giờ báo “Hết giờ suy nghĩ!” và vẫn chờ thầy bấm.
+- **🔊 Đọc câu hỏi** bằng giọng tiếng Việt của trình duyệt (Edge đọc tự nhiên nhất).
+- **Khi trả lời sai**: Hiện đáp án / Cho em trả lời lại / Mời bạn khác. Nút **👉 Gọi bạn khác trả lời** giữ nguyên câu, chọn em khác.
+- **⟳ Câu khác**: đổi câu hỏi mà không đổi em.
+- **Màn Hoàn thành**: hỏi hết bộ thì hiện “Chúc mừng cả lớp!”, số câu Đúng/Chưa đúng, kết quả từng câu, nút “Hỏi lại từ câu 1”.
+- Trái tim: tự thu nhỏ ảnh cho vừa đường viền, không còn chồng chéo khi lớp đông hoặc để “Chỉ ảnh”.
+
 ## v1.6.1 – 09/12/2026
 - Kiểu bay mượt, chậm rãi trở lại như trước: bỏ cách “đẩy cứng” khi tránh che khuất, thay bằng giãn cách mềm (ảnh trôi ra từ từ, không giật).
 - Thay kiểu Xoáy ốc bằng **Trái tim ♥** (1–2 vòng tim, phân bố đều theo đường viền).

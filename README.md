@@ -45,6 +45,14 @@ Sau 1–2 phút, mở trang sẽ hiện màn **Đăng nhập Bút Đỏ**. Mỗi
 
 Phím tắt: `Space` gọi / gọi em khác · `Esc` đóng · `F` toàn màn hình.
 
+## Hỏi bài theo bộ câu hỏi (v1.7)
+Khung **Câu hỏi** ở cả 3 trò (Gọi tên bằng ảnh, Vòng quay, Ống kính):
+- Chọn bộ câu hỏi → mỗi lượt gọi lấy 1 câu (Lần lượt hoặc Ngẫu nhiên, không lặp lại cho tới khi hết bộ). “Số em mỗi lượt” = số em cùng trả lời một câu (để 1 nếu muốn mỗi câu một em).
+- *Hiện câu hỏi*: **Sau khi gọi tên** (mặc định) hoặc **Trước khi gọi tên** (cả lớp cùng nghĩ, Space để gọi em trả lời).
+- *Đếm giờ suy nghĩ*: 0 = tắt. Hết giờ chỉ báo, không tự đóng.
+- *Khi trả lời sai*: Hiện đáp án / Cho em trả lời lại / Mời bạn khác.
+- Trên màn câu hỏi: 🔊 Đọc, A−/A+, ⟳ Câu khác, 👉 Gọi bạn khác trả lời, **Câu tiếp ▶** (Space). Hết bộ → màn **Chúc mừng cả lớp!** với kết quả từng câu.
+
 ## Tên hiển thị
 Trên sân khấu và vòng quay chỉ ghi chữ lót + tên (Đặng Nguyễn Ngọc Vy → *Ngọc Vy*). Nếu lớp có 2 em trùng, thêm họ trong ngoặc: *(Ngô) Ngọc Vy*, *(Đặng) Ngọc Vy*. Màn kết quả ghi đầy đủ họ tên kèm ảnh, không hiện mã học sinh.
 
