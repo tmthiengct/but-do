@@ -53,6 +53,13 @@ Khung **Câu hỏi** ở cả 3 trò (Gọi tên bằng ảnh, Vòng quay, Ống
 - *Khi trả lời sai*: Hiện đáp án / Cho em trả lời lại / Mời bạn khác.
 - Trên màn câu hỏi: 🔊 Đọc, A−/A+, ⟳ Câu khác, 👉 Gọi bạn khác trả lời, **Câu tiếp ▶** (Space). Hết bộ → màn **Chúc mừng cả lớp!** với kết quả từng câu.
 
+## Thống kê buổi học, AI, Ghép cặp, Cắt ảnh (v1.8)
+- **Thống kê → Theo buổi học**: mỗi lớp mỗi ngày một buổi (bấm *Buổi mới* để tách buổi). Thẻ Xếp hạng / Theo câu hỏi / Chưa được gọi / Diễn biến. **⬇ Xuất Excel** ra file .xlsx 4 trang tính.
+- **📊 Phân tích bằng AI**: sao chép yêu cầu dán vào Gemini/ChatGPT/Claude, hoặc bấm *Phân tích ngay bằng Gemini* (dùng khóa AI Studio đã lưu). Mặc định chỉ gửi tên gọi, không gửi họ. Kết quả xuất Word được.
+- **Ghép cặp bằng ảnh**: chọn cỡ nhóm 2–6, cách ghép (tự động / từng nhóm), xử lý em lẻ. Space để bắt đầu / ra nhóm tiếp.
+- **Chia đôi màn hình**: trong khung Câu hỏi của Gọi tên bằng ảnh chọn *Chia đôi màn hình* → bấm Bắt đầu: tự vào trình chiếu, câu hỏi bên phải, Space để gọi em trả lời, *Câu tiếp* sang câu mới.
+- **Cắt ảnh từ ảnh tập thể**: Lớp & ảnh → Sửa → *✂ Cắt từ ảnh tập thể* → chọn ảnh lớp → bấm vào khuôn mặt (hoặc *Tự tìm khuôn mặt*) → Enter.
+
 ## Tên hiển thị
 Trên sân khấu và vòng quay chỉ ghi chữ lót + tên (Đặng Nguyễn Ngọc Vy → *Ngọc Vy*). Nếu lớp có 2 em trùng, thêm họ trong ngoặc: *(Ngô) Ngọc Vy*, *(Đặng) Ngọc Vy*. Màn kết quả ghi đầy đủ họ tên kèm ảnh, không hiện mã học sinh.
 

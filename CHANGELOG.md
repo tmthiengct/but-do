@@ -1,5 +1,13 @@
 # Nhật ký thay đổi
 
+## v1.8.0 – 10/12/2026
+- **Thống kê theo buổi học**: mọi lượt gọi (Gọi tên, Vòng quay, Ống kính) tự ghi vào buổi học hôm nay. Ô số liệu: đã gọi, chưa được gọi, câu hỏi đã dùng, tỉ lệ đúng cả lớp. Các thẻ 🏆 Xếp hạng, ❓ Theo câu hỏi (sắp “Khó nhất trước”, tên HS đúng/sai), ⏳ Chưa được gọi, 🕒 Diễn biến. Nút Buổi mới, Xoá buổi; thẻ “Tích lũy cả năm” giữ bảng cũ.
+- **Xuất Excel (.xlsx)** 4 trang tính: Theo học sinh, Theo câu hỏi, Chi tiết, Chưa được gọi.
+- **📊 Phân tích bằng AI**: tạo sẵn yêu cầu nhận xét cả lớp + từng em (mặc định chỉ gửi tên gọi, ẩn họ); sao chép sang Gemini/ChatGPT/Claude hoặc phân tích ngay bằng khóa Gemini đã lưu; xuất nhận xét ra Word.
+- **Ghép cặp bằng ảnh** (trò mới): lồng quay xáo ảnh, nhả từng cặp/nhóm 2–6 em với ảnh lớn, tự động cả lớp hoặc từng nhóm một, em lẻ vào nhóm 3 hoặc đứng riêng, sao chép danh sách, trình chiếu.
+- **Màn chia đôi khi trình chiếu**: chọn “Hiện câu hỏi: Chia đôi màn hình” – ảnh bay bên trái, câu hỏi và em trả lời bên phải.
+- **Cắt ảnh từ ảnh tập thể**: trong Lớp & ảnh → “✂ Cắt từ ảnh tập thể”; tự tìm khuôn mặt (cần mạng lần đầu), bấm khuôn mặt → Enter để gắn ảnh cho em đang chọn, tự chuyển sang em tiếp theo chưa có ảnh. Ảnh tập thể không được lưu.
+
 ## v1.7.0 – 10/12/2026
 - **Mỗi câu hỏi – một em**: “Số em mỗi lượt” đưa về 1 (5 em cùng lúc là do ô này để 5, không phải do bộ có 5 câu). Bấm **Câu tiếp ▶ / Space** là sang câu mới và gọi 1 em mới.
 - Khung **Câu hỏi** dùng chung cho Gọi tên bằng ảnh, Vòng quay, Ống kính: chọn bộ, tiến độ “Đã hỏi x/y · ✔ · ✘”, nút ↺ Về câu 1; thứ tự Lần lượt/Ngẫu nhiên (không lặp câu trong một lượt bộ).
