@@ -1,5 +1,10 @@
 # Nhật ký thay đổi
 
+## v1.8.1 – 11/12/2026
+- Vòng quay: không còn bị méo khi bấm Trình chiếu/thoát trình chiếu (kể cả lúc đang quay); nút QUAY luôn nằm giữa vòng.
+- Ống kính may mắn: màn hướng dẫn mới (minh họa khung quét, 3 bước, mẹo ánh sáng, nút “Bật camera & sẵn sàng”).
+- **Tự căn giữa khuôn mặt** khi nhập ảnh: máy tách nền ảnh thẻ, tìm đỉnh đầu – cổ – tâm mặt rồi cắt vuông để mọi em cùng cỡ, mặt nằm giữa. Chọn lại thư mục ảnh gốc là cả lớp được căn chuẩn. Nút “✨ Căn giữa khuôn mặt” căn lại ảnh đã lưu (ảnh nào đã bị cắt mất cằm sẽ được báo tên để chọn lại ảnh gốc).
+
 ## v1.8.0 – 10/12/2026
 - **Thống kê theo buổi học**: mọi lượt gọi (Gọi tên, Vòng quay, Ống kính) tự ghi vào buổi học hôm nay. Ô số liệu: đã gọi, chưa được gọi, câu hỏi đã dùng, tỉ lệ đúng cả lớp. Các thẻ 🏆 Xếp hạng, ❓ Theo câu hỏi (sắp “Khó nhất trước”, tên HS đúng/sai), ⏳ Chưa được gọi, 🕒 Diễn biến. Nút Buổi mới, Xoá buổi; thẻ “Tích lũy cả năm” giữ bảng cũ.
 - **Xuất Excel (.xlsx)** 4 trang tính: Theo học sinh, Theo câu hỏi, Chi tiết, Chưa được gọi.
