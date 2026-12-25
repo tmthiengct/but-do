@@ -1,0 +1,12 @@
+# Không bao giờ đưa ảnh hoặc dữ liệu học sinh lên GitHub
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.json
+!config.json
+!version.json
+*.xls
+*.xlsx
+*.docx
+*.zip
